@@ -1,1 +1,3 @@
-console.log("Hello!");
+import { Connection } from "pg";
+
+console.log(new Connection());
